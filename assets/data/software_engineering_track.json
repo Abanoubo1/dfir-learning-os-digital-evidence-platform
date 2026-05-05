@@ -1,0 +1,84 @@
+{
+  "track": "Software Engineering for DFIR",
+  "languages": [
+    "JavaScript",
+    "Node.js",
+    "Python",
+    "SQL"
+  ],
+  "principle": "JavaScript/Node.js لبناء المنصات والأدوات، Python لعقل التحليل DFIR، SQL لتخزين وتنظيم الأدلة.",
+  "years": [
+    {
+      "year": 1,
+      "focus": "Foundations",
+      "months": [
+        "Web orientation & Git",
+        "HTML/CSS",
+        "JavaScript Core I",
+        "JavaScript Core II + JSON",
+        "Python for DFIR Automation",
+        "Mini Tools",
+        "Data Structures",
+        "Debugging",
+        "Offline Apps",
+        "Python Parsing",
+        "Report Interfaces",
+        "Year 1 Capstone"
+      ]
+    },
+    {
+      "year": 2,
+      "focus": "Frontend Engineering",
+      "months": [
+        "Advanced JavaScript",
+        "TypeScript",
+        "React Foundations",
+        "React Hooks & Forms",
+        "Data Visualization",
+        "UX for Investigators",
+        "Frontend Testing",
+        "Secure Frontend",
+        "Project Architecture",
+        "Python Data Pipeline",
+        "Portfolio Engineering",
+        "Year 2 Capstone"
+      ]
+    },
+    {
+      "year": 3,
+      "focus": "Backend Engineering",
+      "months": [
+        "Node.js Fundamentals",
+        "Express & REST APIs",
+        "DFIR Case API Design",
+        "Authentication",
+        "PostgreSQL",
+        "Supabase",
+        "File Handling & Evidence Safety",
+        "Logging & Audit Trails",
+        "API Testing",
+        "Deployment Thinking",
+        "Python Services & Scripts",
+        "Year 3 Capstone"
+      ]
+    },
+    {
+      "year": 4,
+      "focus": "Professional Engineering",
+      "months": [
+        "Architecture",
+        "Design Patterns",
+        "Security Engineering",
+        "Performance",
+        "Data Engineering for DFIR",
+        "Advanced Reporting",
+        "Investigation Platform Design",
+        "Quality Engineering",
+        "Productization",
+        "Capstone Sprint I",
+        "Capstone Sprint II",
+        "Final Professional Capstone"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id":"windows-forensics",
+    "name":"Windows Forensics Report",
+    "case":"Windows Endpoint Investigation",
+    "scope":"Examine a Windows endpoint for user activity, persistence, execution artifacts, browser traces, and timeline evidence without modifying source evidence.",
+    "evidence":"Disk image or triage collection; Windows Event Logs; Registry hives; Prefetch; Amcache/Shimcache; browser history; hashes.",
+    "method":"Verify hashes, preserve chain of custody, mount read-only, parse artifacts, build timeline, correlate findings with legal scope.",
+    "findings":"Summarize execution evidence, file access, logon activity, suspicious persistence, relevant timestamps, and confidence level.",
+    "conclusion":"State whether the evidence supports the allegation, note limitations, and preserve reproducibility steps."
+  },
+  {
+    "id":"mobile-case",
+    "name":"Mobile / Android Case Report",
+    "case":"Android Application Artifact Analysis",
+    "scope":"Analyze mobile application artifacts, SQLite databases, media metadata, and communication traces within the authorized scope.",
+    "evidence":"Logical extraction; app databases; media files; EXIF metadata; notification logs; exported reports; hash values.",
+    "method":"Work on a forensic copy, identify app package paths, inspect SQLite safely, extract timestamps, normalize timezone, and correlate artifacts.",
+    "findings":"Summarize messages, account identifiers, deleted/active records, timestamps, attachments, and uncertainty around recovery methods.",
+    "conclusion":"Explain what the mobile evidence proves, what it does not prove, and whether additional acquisition is recommended."
+  },
+  {
+    "id":"network-incident",
+    "name":"Network Incident Report",
+    "case":"Network Intrusion Reconstruction",
+    "scope":"Review PCAP/log evidence to reconstruct network activity, identify suspicious hosts, protocols, indicators, and attack timeline.",
+    "evidence":"PCAP files; Zeek logs; DNS/HTTP/TLS records; firewall logs; extracted files; IOC list.",
+    "method":"Hash evidence, parse traffic, filter DNS/HTTP/TLS, identify conversations, extract indicators, reconstruct timeline, validate with logs.",
+    "findings":"List source/destination IPs, domains, suspicious requests, payload indicators, exfiltration signs, and timeline of key events.",
+    "conclusion":"Provide incident summary, likely impact, confidence level, and recommended containment/follow-up."
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "name": "DFIR Engineering & Digital Evidence Platform",
+  "short_name": "DFIR Platform",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0D1117",
+  "theme_color": "#0D1117",
+  "description": "Bilingual DFIR, digital evidence, legal, Python, and software engineering learning platform.",
+  "icons": [
+    {
+      "src": "assets/favicon/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/favicon/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "orientation": "any",
+  "categories": [
+    "education",
+    "productivity",
+    "security"
+  ],
+  "lang": "ar",
+  "dir": "auto"
+}

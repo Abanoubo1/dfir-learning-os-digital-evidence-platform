@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#58A6FF"/>
+      <stop offset="0.55" stop-color="#39C5CF"/>
+      <stop offset="1" stop-color="#3FB950"/>
+    </linearGradient>
+  </defs>
+  <rect width="180" height="180" rx="38" fill="#0D1117"/>
+  <circle cx="76" cy="74" r="38" fill="none" stroke="url(#g)" stroke-width="10"/>
+  <line x1="105" y1="104" x2="135" y2="134" stroke="url(#g)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M92 55h34M109 55v55M85 110h48" stroke="#D29922" stroke-width="8" stroke-linecap="round"/>
+  <path d="M96 72l-18 34h36zM122 72l-18 34h36z" fill="none" stroke="#D29922" stroke-width="5" stroke-linejoin="round"/>
+  <text x="90" y="159" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="24" fill="#E6EDF3">DFIR</text>
+</svg>

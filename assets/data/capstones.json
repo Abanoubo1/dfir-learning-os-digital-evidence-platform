@@ -1,0 +1,6 @@
+[
+ {"year":"Year 1","title":"Foundation DFIR Portfolio","scope":"تحقيق تدريبي بسيط يجمع Disk + Windows artifacts + تقرير قانوني تقني.","deliverables":["صورة دليل تدريبية","Hash log","Timeline مختصر","تقرير 3 صفحات"],"rubric":["سلامة الدليل","وضوح المنهجية","نتائج قابلة للتحقق","لغة قانونية واضحة"]},
+ {"year":"Year 2","title":"Windows Breach Investigation","scope":"تحليل جهاز Windows مصاب: Event Logs, Prefetch, Registry, Browser artifacts.","deliverables":["Timeline كامل","IOCs","فرضية الاختراق","توصيات احتواء"],"rubric":["ترابط زمني","أدلة تدعم الاستنتاج","تمييز بين факт واستنتاج","توصيات عملية"]},
+ {"year":"Year 3","title":"Android Messaging Artifact Case","scope":"تحليل تطبيق مراسلة تدريبي: SQLite, Media, EXIF, deleted records.","deliverables":["قائمة Artifacts","Queries موثقة","Chain of Custody","تقرير ثنائي اللغة"],"rubric":["حماية الخصوصية","دقة الاستعلامات","تفسير قانوني","صور داعمة"]},
+ {"year":"Year 4","title":"Full Incident Response Court-Ready Report","scope":"تحقيق شامل من PCAP + Disk + Memory + Malware triage مع تقرير قابل للعرض.","deliverables":["Executive summary","Technical appendix","Evidence matrix","Court-ready conclusion"],"rubric":["اكتمال الأدلة","اتساق القصة","قابلية التكرار","اللغة الخبيرة"]}
+]

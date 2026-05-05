@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>DFIR Engineering & Digital Evidence Platform</title>
+<meta name="description" content="A bilingual DFIR, digital evidence, legal investigation, Python automation, and software engineering learning platform by Abanoub Wagih Salib.">
+<meta property="og:title" content="DFIR Engineering & Digital Evidence Platform">
+<meta property="og:description" content="Learn DFIR, digital evidence, cyber law, Python automation, and software engineering through a structured investigation platform.">
+<meta property="og:type" content="website">
+<meta name="author" content="Abanoub Wagih Salib">
+<meta name="keywords" content="DFIR, Digital Forensics, Incident Response, Digital Evidence, Cyber Law, Python, Software Engineering, Node.js, JavaScript">
+<meta property="og:image" content="assets/social-preview.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DFIR Engineering & Digital Evidence Platform">
+<meta name="twitter:description" content="A bilingual DFIR, digital evidence, legal investigation, Python automation, and software engineering learning platform by Abanoub Wagih Salib.">
+<meta name="twitter:image" content="assets/social-preview.svg">
+
+
+<link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+<link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/vendor/fontawesome-local.css">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="stylesheet" href="assets/css/full-upgrade.css">
+<link rel="stylesheet" href="assets/css/hostinger-polish.css">
+<link rel="stylesheet" href="assets/css/smart-usage.css">
+<link rel="stylesheet" href="assets/css/investigation-studio.css">
+<link rel="stylesheet" href="assets/css/resources-pro.css?v=11">
+<link rel="stylesheet" href="assets/css/i18n-enhancements.css?v=12">
+<link rel="stylesheet" href="assets/css/final-growth.css?v=1">
+<link rel="stylesheet" href="assets/css/smart-engine.css?v=1">
+<link rel="stylesheet" href="assets/css/next-level-features.css?v=1">
+</head><body>
+<main class="container">
+<header class="hero"><span class="eyebrow"><i class="fa-solid fa-graduation-cap"></i> Academic Structured + Multi-Track</span>
+<h1>DFIR Engineering & Digital Evidence Platform | منصة هندسة الأدلة الرقمية والتحقيق الجنائي</h1>
+<p class="subtitle">منصة ثنائية اللغة تجمع DFIR، الأدلة الرقمية، القانون، Python، وهندسة البرمجيات لبناء أدوات تحقيق احترافية.</p>
+<div class="hero-grid"><div><div class="progress-label"><span>Overall Progress</span><span id="overallPct">0%</span></div><div class="progress"><div class="bar" id="overallBar"></div></div></div>
+<div class="actions"><button class="btn primary" id="printBtn"><i class="fa-solid fa-file-pdf"></i> PDF</button><button class="btn success" id="backupBtn"><i class="fa-solid fa-download"></i> Backup</button><button class="btn purple" id="csvBtn"><i class="fa-solid fa-table"></i> Notion CSV</button><button class="btn" id="importBtn"><i class="fa-solid fa-upload"></i> Import</button><input id="importInput" type="file" accept="application/json" style="display:none"><button class="btn danger" id="resetBtn"><i class="fa-solid fa-rotate-left"></i> Reset</button></div></div>
+<div class="upgrade-toolbar"><a class="btn primary" href="landing.html" id="openLandingBtn"><i class="fa-solid fa-house"></i> Landing</a><a class="btn" href="public-roadmap.html"><i class="fa-solid fa-map"></i> Public Roadmap</a><button class="btn" id="toggleTheme"><i class="fa-solid fa-circle-half-stroke"></i> Dark/Light</button><button class="btn success" onclick="document.querySelector('[data-tab=admin]')?.click()"><i class="fa-solid fa-mobile-screen"></i> Install / Admin</button></div><div class="stats"><div class="stat-card"><span>Done</span><strong id="doneCount">0</strong></div><div class="stat-card"><span>Total</span><strong id="totalCount">0</strong></div><div class="stat-card"><span>XP</span><strong id="xpCount">0</strong></div><div class="stat-card"><span>Level</span><strong id="levelName">Beginner</strong></div><div class="stat-card"><span>Badges</span><strong id="badgeCount">0</strong></div><div class="stat-card"><span>Month</span><strong id="activeMonth">—</strong></div></div></header>
+<nav class="tabs"><button class="tab active" data-tab="roadmap"><i class="fa-solid fa-calendar-days"></i> Roadmap</button><button class="tab" data-tab="resources"><i class="fa-solid fa-book-open-reader"></i> Resources</button><button class="tab" data-tab="badges"><i class="fa-solid fa-medal"></i> Badges</button><button class="tab" data-tab="cases"><i class="fa-solid fa-folder-tree"></i> Cases</button><button class="tab" data-tab="report"><i class="fa-solid fa-file-signature"></i> Report</button><button class="tab" data-tab="projects"><i class="fa-solid fa-list-check"></i> Projects</button><button class="tab" data-tab="dashboard"><i class="fa-solid fa-chart-line"></i> Dashboard</button><button class="tab" data-tab="investigationStudio"><i class="fa-solid fa-user-secret"></i> Investigation Studio</button><button class="tab" data-tab="startHere"><i class="fa-solid fa-compass"></i> Start Here</button><button class="tab" data-tab="placementTest"><i class="fa-solid fa-brain"></i> Placement Test</button><button class="tab" data-tab="changelog"><i class="fa-solid fa-code-branch"></i> Changelog</button><button class="tab" data-tab="portfolioPage"><i class="fa-solid fa-id-card"></i> Portfolio</button><button class="tab" data-tab="projectShowcase"><i class="fa-solid fa-rocket"></i> Showcase</button><button class="tab" data-tab="demoMode"><i class="fa-solid fa-eye"></i> Demo</button><button class="tab" data-tab="smartEngine"><i class="fa-solid fa-wand-magic-sparkles"></i> Smart Engine</button><button class="tab" data-tab="caseGenerator"><i class="fa-solid fa-dice"></i> Case Generator</button><button class="tab" data-tab="advancedLab"><i class="fa-solid fa-vial-circle-check"></i> Advanced Lab</button><button class="tab" data-tab="knowledgeBase"><i class="fa-solid fa-book-atlas"></i> Knowledge Base</button><button class="tab" data-tab="simulationEngine"><i class="fa-solid fa-gamepad"></i> Simulation Engine</button><button class="tab" data-tab="skillTree"><i class="fa-solid fa-sitemap"></i> Skill Tree</button><button class="tab" data-tab="courtPro"><i class="fa-solid fa-gavel"></i> Court Pro</button><button class="tab" data-tab="evidenceVault"><i class="fa-solid fa-box-archive"></i> Evidence Vault</button><button class="tab" data-tab="memoryTrainer"><i class="fa-solid fa-brain"></i> Memory Trainer</button><button class="tab" data-tab="learningOS"><i class="fa-solid fa-layer-group"></i> Learning OS</button></nav>
+
+<section id="proV2" class="pro-command-center">
+  <div class="pro-header">
+    <div>
+      <span class="eyebrow"><i class="fa-solid fa-bolt"></i> V2 PRO Command Center</span>
+      <h2>AI Coach + Streak + Track Progress + Goals + Lab Mode</h2>
+      <p class="subtitle">نسخة احترافية: تحليل تقدمك، اقتراحات ذكية، أهداف، Streak، وFocus Lab مع Pomodoro.</p>
+    </div>
+    <div class="actions">
+      <button class="btn purple" id="startLabBtn"><i class="fa-solid fa-flask-vial"></i> Start Lab Mode</button>
+      <label class="mode-toggle"><input type="checkbox" id="legalModeToggle"> Legal Mode</label>
+    </div>
+  </div>
+
+  <div class="pro-grid">
+    <div class="pro-card">
+      <h3><i class="fa-solid fa-fire"></i> Study Streak</h3>
+      <div class="pro-big" id="streakDays">0 يوم</div>
+      <p class="subtitle" id="streakHint">ابدأ اليوم بتحديد مهمة واحدة.</p>
+    </div>
+
+    <div class="pro-card">
+      <h3><i class="fa-solid fa-brain"></i> AI Study Coach</h3>
+      <div class="coach-box-pro" id="proCoachBox">سيظهر التوجيه بعد حساب تقدمك.</div>
+    </div>
+
+    <div class="pro-card">
+      <h3><i class="fa-solid fa-bullseye"></i> Goals</h3>
+      <select id="goalType">
+        <option value="daily">Daily Goal</option>
+        <option value="weekly">Weekly Goal</option>
+        <option value="monthly">Monthly Goal</option>
+      </select>
+      <form class="goal-form" id="goalForm">
+        <input id="goalInput" placeholder="مثال: حل Lab Wireshark">
+        <button class="btn primary" type="submit">Add</button>
+      </form>
+    </div>
+
+    <div class="pro-card">
+      <h3><i class="fa-solid fa-chart-pie"></i> Track Progress</h3>
+      <div id="trackProgressRoot"></div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:14px">
+    <h3><i class="fa-solid fa-list-check"></i> Goal Board</h3>
+    <div class="goal-list" id="goalRoot"></div>
+  </div>
+</section>
+
+<div class="lab-overlay" id="labOverlay">
+  <div class="lab-shell">
+    <div class="lab-top">
+      <div>
+        <span class="eyebrow"><i class="fa-solid fa-flask-vial"></i> Lab Mode</span>
+        <h2>Fullscreen Focus Session</h2>
+        <p class="subtitle">Pomodoro: 25 دقيقة تركيز + 5 دقائق راحة. اختر مهمة واحدة وأنهِها بدون تشتيت.</p>
+      </div>
+      <div class="actions">
+        <button class="btn success" id="labStartPause"><i class="fa-solid fa-play"></i> Start</button>
+        <button class="btn" id="labReset"><i class="fa-solid fa-rotate"></i> Reset</button>
+        <button class="btn danger" id="labClose"><i class="fa-solid fa-xmark"></i> Close</button>
+      </div>
+    </div>
+    <div class="lab-timer" id="labTimer">25:00</div>
+    <div class="progress"><div class="bar" id="labTimerBar" style="width:0%"></div></div>
+    <div class="lab-focus-box">
+      <h3><i class="fa-solid fa-crosshairs"></i> Suggested Focus</h3>
+      <p id="labSuggestion" class="subtitle">سيتم اختيار أفضل مهمة بناءً على أضعف Track.</p>
+      <div class="lab-task-list" id="labTaskList"></div>
+    </div>
+  </div>
+</div>
+
+<section id="roadmap" class="pane active"><div id="yearsRoot"></div></section>
+<section id="resources" class="pane"><h2 class="section-title"><i class="fa-solid fa-magnifying-glass"></i> Free Arabic + English Resources</h2><div class="resource-tools"><input id="resourceSearch" placeholder="Search: Arabic, Autopsy, Python, Law..."><select id="resourceFilter"><option value="">All Types</option></select><select id="langFilter"><option value="">All Languages</option><option>Arabic</option><option>English</option></select></div><div class="grid4" id="resourceRoot"></div></section>
+<section id="badges" class="pane"><h2 class="section-title"><i class="fa-solid fa-medal"></i> Levels + Badges</h2><div class="grid4" id="badgeRoot"></div></section>
+<section id="cases" class="pane"><h2 class="section-title"><i class="fa-solid fa-folder-tree"></i> Academic Case Simulation</h2><div class="grid3" id="caseRoot"></div></section>
+<section id="report" class="pane"><h2 class="section-title"><i class="fa-solid fa-file-signature"></i> Bilingual Report Generator</h2><div class="dashboard-grid"><div class="card"><label>Case Name / اسم القضية</label><input id="reportCase" class="save-input" data-key="reportCase" placeholder="WhatsApp Deleted Messages Case"><label>Scope / نطاق الفحص</label><textarea id="reportScope" class="save-input" data-key="reportScope"></textarea><label>Evidence / الأدلة</label><textarea id="reportEvidence" class="save-input" data-key="reportEvidence"></textarea><label>Methodology / المنهجية</label><textarea id="reportMethod" class="save-input" data-key="reportMethod"></textarea><label>Findings / النتائج</label><textarea id="reportFindings" class="save-input" data-key="reportFindings"></textarea><label>Conclusion / الخلاصة</label><textarea id="reportConclusion" class="save-input" data-key="reportConclusion"></textarea><button class="btn primary" id="generateReport">Generate</button><button class="btn" id="copyReport">Copy</button></div><div class="report-box" id="reportOutput">Generate a report.</div></div></section>
+<section id="projects" class="pane"><h2 class="section-title"><i class="fa-solid fa-diagram-project"></i> Extra Projects</h2><div class="card"><form class="todo-form" id="todoForm"><input id="todoInput" placeholder="Add project/lab..."><button class="btn primary" type="submit">Add</button></form><div class="todo-list" id="todoRoot"></div></div></section>
+<section id="dashboard" class="pane"><div class="dashboard-grid"><div class="card"><h2>Smart Coach</h2><label>Study Hours</label><input id="studyHours" type="number" min="0" class="save-input" data-key="studyHours"><textarea class="save-input" data-key="generalNotes" placeholder="General notes..."></textarea><div id="coachBox" class="report-box" style="min-height:120px;margin-top:12px"></div></div><div class="card"><h2>Monthly Progress</h2><canvas id="chart" height="180"></canvas></div></div><h2 class="section-title">Activity Heatmap</h2><div class="card"><div class="heatmap" id="heatmap"></div></div><h2 class="section-title">Notion / Google Drive</h2><div class="grid3"><div class="card"><h3>Notion CSV</h3><button class="btn purple" id="csvBtn2">Export CSV</button></div><div class="card"><h3>Google Drive</h3><a class="btn" href="https://drive.google.com/" target="_blank">Open Drive</a></div><div class="card"><h3>Focus Mode</h3><button class="btn" onclick="document.querySelector('[data-tab=roadmap]').click()">Go Roadmap</button></div></div></section>
+
+<section id="investigationStudio" class="pane">
+  <div class="studio-hero">
+    <span class="eyebrow"><i class="fa-solid fa-user-secret"></i> Professional Investigation Studio</span>
+    <h2>منصة التفكير والتحقيق القضائي الرقمي</h2>
+    <p class="subtitle">Thinking Mode + Legal Scenario + Mistake Tracker + Case Notebook + Hypothesis Builder + Workflow + Timeline + Explain Finding + Court Challenge. تعمل بالكامل على Hostinger Business بدون Backend.</p>
+    <div class="studio-toolbar">
+      <select id="studioCase"><option value="general">General / عام</option></select>
+      <button class="btn primary" id="studioToReport"><i class="fa-solid fa-file-signature"></i> Send to Report</button>
+      <button class="btn success" id="exportInvestigation"><i class="fa-solid fa-download"></i> Export Studio Backup</button>
+      <button class="btn" onclick="window.print()"><i class="fa-solid fa-print"></i> Print Studio</button>
+    </div>
+  </div>
+
+  <div class="studio-grid">
+    <div class="studio-card">
+      <h3><i class="fa-solid fa-brain"></i> Thinking Mode</h3>
+      <p class="studio-muted">سؤال يومي لتدريب طريقة تفكير المحقق، وليس مجرد تنفيذ مهام.</p>
+      <div class="studio-question" id="thinkingQuestion">Loading...</div>
+      <textarea id="thinkingAnswer" placeholder="اكتب إجابتك التحليلية هنا..."></textarea>
+      <button class="btn primary" id="saveThinking">Save Thinking</button>
+    </div>
+
+    <div class="studio-card">
+      <h3><i class="fa-solid fa-scale-balanced"></i> Legal Scenario Mode</h3>
+      <p class="studio-muted">Checklist قانوني لكل Case: القبول، سلامة الدليل، Chain of Custody.</p>
+      <div class="studio-list" id="legalChecklist"></div>
+    </div>
+
+    <div class="studio-card wide">
+      <h3><i class="fa-solid fa-book-open"></i> Case Notebook</h3>
+      <div class="studio-row"><div><label>Scope / نطاق الفحص</label><textarea id="note_scope"></textarea></div><div><label>Notes / ملاحظات</label><textarea id="note_notes"></textarea></div></div>
+      <div class="studio-row"><div><label>Evidence / الأدلة</label><textarea id="note_evidence"></textarea></div><div><label>Hypothesis / الفرضية</label><textarea id="note_hypothesis"></textarea></div></div>
+      <label>Conclusion / الخلاصة</label><textarea id="note_conclusion"></textarea>
+      <button class="btn success" id="saveNotebook">Save Notebook</button>
+    </div>
+
+    <div class="studio-card">
+      <h3><i class="fa-solid fa-lightbulb"></i> Hypothesis Builder</h3>
+      <input id="hypothesisText" placeholder="الفرضية: مثال: الدخول تم عبر حساب مخترق">
+      <textarea id="hypothesisEvidence" placeholder="الدليل الذي يدعم الفرضية"></textarea>
+      <input id="hypothesisArtifact" placeholder="Artifact / Source: Event ID, Registry, PCAP...">
+      <button class="btn primary" id="addHypothesis">Add Hypothesis</button>
+      <div class="studio-list" id="hypothesisList"></div>
+    </div>
+
+    <div class="studio-card">
+      <h3><i class="fa-solid fa-route"></i> Investigation Workflow</h3>
+      <p class="studio-muted">اتبع مراحل التحقيق بالترتيب لضمان منهجية واضحة قابلة للدفاع.</p>
+      <div class="studio-list" id="workflowRoot"></div>
+    </div>
+
+    <div class="studio-card wide">
+      <h3><i class="fa-solid fa-timeline"></i> Timeline Builder</h3>
+      <div class="studio-row"><input id="tlTime" placeholder="Time: 2026-05-03 14:30"><input id="tlSource" placeholder="Source: Event Log / PCAP / Android DB"></div>
+      <textarea id="tlEvent" placeholder="Event description / وصف الحدث"></textarea>
+      <select id="tlConfidence"><option>High</option><option>Medium</option><option>Low</option></select>
+      <button class="btn primary" id="addTimeline">Add Timeline Event</button>
+      <div class="timeline-list" id="timelineList"></div>
+    </div>
+
+    <div class="studio-card">
+      <h3><i class="fa-solid fa-circle-exclamation"></i> Mistake Tracker</h3>
+      <div class="studio-row"><select id="mistakeType"><option>Report writing</option><option>Evidence handling</option><option>Timeline correlation</option><option>Legal reasoning</option><option>Tool usage</option></select><select id="mistakeSeverity"><option>Low</option><option>Medium</option><option>High</option></select></div>
+      <textarea id="mistakeNote" placeholder="ما الخطأ؟ كيف ستمنع تكراره؟"></textarea>
+      <button class="btn primary" id="addMistake">Add Mistake</button>
+      <div class="mistake-counts" id="mistakeStats"></div>
+      <div class="studio-list" id="mistakeList"></div>
+    </div>
+
+    <div class="studio-card">
+      <h3><i class="fa-solid fa-magnifying-glass-chart"></i> Explain Your Finding</h3>
+      <input id="findingText" placeholder="Finding / النتيجة">
+      <textarea id="findingExplain" placeholder="كيف وصلت لهذه النتيجة؟"></textarea>
+      <textarea id="findingEvidence" placeholder="ما الدليل الذي يثبتها؟"></textarea>
+      <button class="btn success" id="addFinding">Add Explained Finding</button>
+      <div class="studio-list" id="findingList"></div>
+    </div>
+
+    <div class="studio-card wide">
+      <h3><i class="fa-solid fa-gavel"></i> Court Challenge Mode</h3>
+      <p class="court-prompt" id="courtPrompt">Loading...</p>
+      <textarea id="courtAnswer" placeholder="اكتب دفاعك الفني والقانوني عن التقرير..."></textarea>
+      <button class="btn purple" id="saveCourt">Save Court Answer</button>
+    </div>
+  </div>
+</section>
+
+<section id="startHere" class="pane">
+  <h2 class="section-title"><i class="fa-solid fa-compass"></i> Start Here / ابدأ من هنا</h2>
+  <div class="card final-intro-card">
+    <h3>DFIR Engineering & Digital Evidence Platform</h3>
+    <p class="subtitle">ابدأ حسب خلفيتك: مبتدئ، مطور، قانوني، أو مسار كامل يجمع DFIR وPython وهندسة البرمجيات والقانون.</p>
+    <div class="grid4">
+      <div class="case-card"><h3>👶 Beginner</h3><p>ابدأ من المفاهيم، أساسيات الكمبيوتر، JavaScript، وDFIR من الصفر.</p><button class="btn primary" data-start-path="beginner">ابدأ المسار</button></div>
+      <div class="case-card"><h3>💻 Developer</h3><p>ركز على DFIR، Python Automation، الأمن، وبناء أدوات التحقيق.</p><button class="btn success" data-start-path="developer">ابدأ المسار</button></div>
+      <div class="case-card"><h3>⚖️ Legal</h3><p>ركز على الدليل الرقمي، Chain of Custody، التقارير، والدفاع أمام المحكمة.</p><button class="btn purple" data-start-path="legal">ابدأ المسار</button></div>
+      <div class="case-card"><h3>🚀 Full Path</h3><p>المسار الكامل: DFIR + Software Engineering + Python + Legal.</p><button class="btn" data-start-path="full">ابدأ المسار</button></div>
+    </div>
+    <div id="startHereResult" class="report-box" style="min-height:90px;margin-top:14px">اختر مسارك لتظهر خطة بداية مختصرة.</div>
+  </div>
+</section>
+
+<section id="placementTest" class="pane">
+  <h2 class="section-title"><i class="fa-solid fa-brain"></i> Placement Test / اختبار تحديد المستوى</h2>
+  <div class="dashboard-grid">
+    <div class="card">
+      <label>خبرتك في DFIR</label>
+      <select id="ptDfir"><option value="0">لا أعرف الأساسيات</option><option value="1">أعرف مفاهيم عامة</option><option value="2">استخدمت أدوات مثل Autopsy/Wireshark</option><option value="3">حللت حالات فعلية أو Labs</option></select>
+      <label>خبرتك في البرمجة</label>
+      <select id="ptCode"><option value="0">لا أعرف البرمجة</option><option value="1">أساسيات بسيطة</option><option value="2">JavaScript أو Python متوسط</option><option value="3">بنيت مشاريع حقيقية</option></select>
+      <label>خبرتك القانونية/الأدلة الرقمية</label>
+      <select id="ptLegal"><option value="0">لا أعرف</option><option value="1">مفاهيم عامة</option><option value="2">أفهم التقارير وسلامة الدليل</option><option value="3">أتعامل مع سيناريوهات قانونية</option></select>
+      <button class="btn primary" id="runPlacementTest"><i class="fa-solid fa-wand-magic-sparkles"></i> Analyze</button>
+    </div>
+    <div class="report-box" id="placementResult">أجب عن الأسئلة ثم اضغط Analyze.</div>
+  </div>
+</section>
+
+<section id="changelog" class="pane">
+  <h2 class="section-title"><i class="fa-solid fa-code-branch"></i> Changelog / سجل التحديثات</h2>
+  <div class="card">
+    <h3>v1.0 GitHub Stable — DFIR Engineering Platform</h3>
+    <ul style="padding-right:22px;color:var(--muted)">
+      <li>إصلاح العنوان ونظام الترجمة i18n.</li>
+      <li>إضافة Start Here وPlacement Test وChangelog.</li>
+      <li>الحفاظ على Roadmap وInvestigation Studio وResources Pro وSoftware Engineering Track.</li>
+      <li>إضافة README تسويقي احترافي باسم Abanoub Wagih Salib.</li>
+      <li>تجهيز GitHub Pages عبر .nojekyll وملفات manifest/service worker.</li>
+      <li>الحفاظ على إصلاحات منع التجميد: تحميل الشهور/الأسابيع/المسارات تدريجيًا.</li>
+    </ul>
+  </div>
+</section>
+
+
+<section id="portfolioPage" class="pane final-growth-pane">
+  <h2 class="section-title"><i class="fa-solid fa-id-card"></i> Portfolio / صفحة الإنجازات</h2>
+  <div class="dashboard-grid">
+    <div class="card final-feature-card">
+      <h3>Abanoub Wagih Salib</h3>
+      <p class="subtitle">DFIR learner, legal-tech builder, and software engineering practitioner focused on digital evidence platforms.</p>
+      <div class="final-kpi-grid">
+        <div><span>Focus</span><strong>DFIR + Legal</strong></div>
+        <div><span>Builder Stack</span><strong>JS / Node / Python</strong></div>
+        <div><span>Platform</span><strong>Bilingual</strong></div>
+      </div>
+      <button class="btn success" id="exportPortfolioBtn"><i class="fa-solid fa-download"></i> Export Portfolio JSON</button>
+    </div>
+    <div class="card final-feature-card">
+      <h3>Certificate / شهادة</h3>
+      <p class="subtitle">Generate a local learning certificate from your current progress. This is stored locally and is suitable for personal portfolio use.</p>
+      <input id="certName" placeholder="Name / الاسم" value="Abanoub Wagih Salib">
+      <button class="btn purple" id="generateCertificateBtn"><i class="fa-solid fa-award"></i> Generate Certificate</button>
+      <div id="certificatePreview" class="certificate-preview">Certificate preview will appear here.</div>
+    </div>
+  </div>
+</section>
+
+<section id="projectShowcase" class="pane final-growth-pane">
+  <h2 class="section-title"><i class="fa-solid fa-rocket"></i> Project Showcase / معرض المشاريع</h2>
+  <div class="grid4">
+    <div class="case-card"><h3>Evidence Tracker</h3><p>Track digital evidence, hash values, source, owner, and chain of custody state.</p><span class="pill green">DFIR Tool</span></div>
+    <div class="case-card"><h3>Timeline Builder</h3><p>Build chronological incident timelines from logs, artifacts, and investigator notes.</p><span class="pill purple">Investigation</span></div>
+    <div class="case-card"><h3>Report Generator</h3><p>Create bilingual forensic reports suitable for legal review and court explanation.</p><span class="pill yellow">Legal</span></div>
+    <div class="case-card"><h3>Case Notebook</h3><p>Document scope, hypothesis, evidence, findings, and conclusions in one place.</p><span class="pill">Notebook</span></div>
+    <div class="case-card"><h3>Log Analyzer Dashboard</h3><p>Use Python to parse logs and JavaScript dashboards to explain the findings.</p><span class="pill green">Python Brain</span></div>
+    <div class="case-card"><h3>Legal Evidence Review</h3><p>Checklist-driven review for admissibility, integrity, and documentation quality.</p><span class="pill yellow">Court Ready</span></div>
+  </div>
+</section>
+
+<section id="demoMode" class="pane final-growth-pane">
+  <h2 class="section-title"><i class="fa-solid fa-eye"></i> Demo Mode / وضع العرض</h2>
+  <div class="card final-feature-card">
+    <p class="subtitle">Demo Mode lets visitors explore the platform without changing your real learning data. It uses a temporary local namespace and can be disabled anytime.</p>
+    <div class="actions">
+      <button class="btn primary" id="enableDemoMode"><i class="fa-solid fa-play"></i> Enable Demo Mode</button>
+      <button class="btn danger" id="disableDemoMode"><i class="fa-solid fa-stop"></i> Disable Demo Mode</button>
+      <button class="btn" id="clearDemoData"><i class="fa-solid fa-broom"></i> Clear Demo Data</button>
+    </div>
+    <div id="demoModeStatus" class="report-box" style="min-height:80px;margin-top:14px">Demo Mode status will appear here.</div>
+  </div>
+</section>
+
+
+
+<section id="smartEngine" class="pane smart-final-pane">
+  <h2 class="section-title"><i class="fa-solid fa-wand-magic-sparkles"></i> Smart Learning Engine / محرك التعلم الذكي</h2>
+  <div class="dashboard-grid">
+    <div class="card smart-card">
+      <h3>Skill Gap Detector</h3>
+      <p class="subtitle">يحلل تقدمك محليًا ويقترح مراجعة في أضعف مسار بدون Backend.</p>
+      <button class="btn primary" id="runSkillGap"><i class="fa-solid fa-chart-simple"></i> Analyze My Gaps</button>
+      <div id="skillGapOutput" class="report-box smart-output">اضغط Analyze لعرض التحليل.</div>
+    </div>
+    <div class="card smart-card">
+      <h3>Professional Dashboard</h3>
+      <div class="smart-kpi-grid">
+        <div><span>Study Hours</span><strong id="smartHours">0</strong></div>
+        <div><span>Completed</span><strong id="smartDone">0</strong></div>
+        <div><span>XP</span><strong id="smartXp">0</strong></div>
+        <div><span>Next Focus</span><strong id="smartFocus">DFIR</strong></div>
+      </div>
+      <button class="btn success" id="refreshSmartDashboard">Refresh Dashboard</button>
+    </div>
+  </div>
+
+  <div class="card smart-card" style="margin-top:16px">
+    <h3>Adaptive Learning Plan</h3>
+    <p class="subtitle">الخطة تتغير حسب تقدمك: لو Python ضعيف يظهر لك Python، لو Reporting ضعيف يظهر Legal/Report.</p>
+    <div class="actions">
+      <button class="btn primary" id="generateAdaptivePlan">Generate 7-Day Plan</button>
+      <button class="btn" id="exportAdaptivePlan">Export Plan</button>
+    </div>
+    <div id="adaptivePlanOutput" class="smart-plan-grid"></div>
+  </div>
+</section>
+
+<section id="caseGenerator" class="pane smart-final-pane">
+  <h2 class="section-title"><i class="fa-solid fa-dice"></i> Case Generator / مولد حالات تدريبية</h2>
+  <div class="dashboard-grid">
+    <div class="card smart-card">
+      <label>Case Type</label>
+      <select id="caseGenType"><option>Windows Intrusion</option><option>Android WhatsApp</option><option>Network PCAP</option><option>Malware Triage</option><option>Legal Evidence Review</option></select>
+      <label>Difficulty</label>
+      <select id="caseGenDifficulty"><option>Easy</option><option>Medium</option><option>Hard</option></select>
+      <button class="btn primary" id="generateCaseBtn"><i class="fa-solid fa-shuffle"></i> Generate Case</button>
+      <button class="btn success" id="sendCaseToStudio"><i class="fa-solid fa-user-secret"></i> Send to Investigation Studio</button>
+    </div>
+    <div class="report-box" id="generatedCaseOutput">اضغط Generate Case لإنشاء سيناريو تدريبي.</div>
+  </div>
+</section>
+
+<section id="advancedLab" class="pane smart-final-pane">
+  <h2 class="section-title"><i class="fa-solid fa-vial-circle-check"></i> Advanced DFIR Lab Mode / معمل DFIR متقدم</h2>
+  <div class="dashboard-grid">
+    <div class="card smart-card">
+      <h3>Inline Lab Dataset</h3>
+      <p class="subtitle">حلل Logs جاهزة داخل الصفحة بدون رفع ملفات.</p>
+      <textarea id="labDataset" spellcheck="false">2026-05-05 10:01:22 LOGIN_SUCCESS user=admin ip=192.168.1.20
+2026-05-05 10:04:12 POWERSHELL_ENCODED user=admin cmd=JABlAHY...
+2026-05-05 10:08:44 DNS_QUERY host=workstation-7 domain=suspicious-example.net
+2026-05-05 10:10:03 FILE_CREATED path=C:\\Users\\Public\\updater.exe sha256=unknown
+2026-05-05 10:14:39 OUTBOUND_CONNECTION ip=185.199.108.153 port=443</textarea>
+      <div class="actions"><button class="btn primary" id="analyzeLabDataset">Analyze Lab</button><button class="btn" id="resetLabDataset">Reset Dataset</button></div>
+    </div>
+    <div class="report-box" id="labAnalysisOutput">نتائج التحليل ستظهر هنا.</div>
+  </div>
+</section>
+
+<section id="knowledgeBase" class="pane smart-final-pane">
+  <h2 class="section-title"><i class="fa-solid fa-book-atlas"></i> Knowledge Base / قاعدة المعرفة</h2>
+  <div class="resource-tools"><input id="kbSearch" placeholder="Search terms: hash, timeline, chain, registry..."><select id="kbCategory"><option value="">All Categories</option><option>DFIR</option><option>Legal</option><option>Software</option><option>Python</option></select></div>
+  <div class="grid4" id="kbRoot"></div>
+</section>
+
+
+<section id="simulationEngine" class="pane next-level-pane">
+  <h2 class="section-title"><i class="fa-solid fa-gamepad"></i> DFIR Simulation Engine / محرك محاكاة التحقيق</h2>
+  <div class="dashboard-grid">
+    <div class="card next-card">
+      <h3>Scenario Builder</h3>
+      <p class="subtitle">يولد سيناريو تدريبي متكامل: خلفية، أدلة، سجلات، أسئلة، ومخرجات مطلوبة.</p>
+      <div class="studio-row"><select id="simDomain"><option>Windows Intrusion</option><option>Mobile Evidence</option><option>Network Incident</option><option>Malware Triage</option><option>Legal Evidence Review</option></select><select id="simLevel"><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></div>
+      <button class="btn primary" id="generateSimulation"><i class="fa-solid fa-shuffle"></i> Generate Simulation</button>
+      <button class="btn success" id="exportSimulation"><i class="fa-solid fa-download"></i> Export Simulation</button>
+    </div>
+    <div class="report-box next-output" id="simulationOutput">اضغط Generate Simulation لإنشاء تمرين كامل.</div>
+  </div>
+</section>
+
+<section id="skillTree" class="pane next-level-pane">
+  <h2 class="section-title"><i class="fa-solid fa-sitemap"></i> Skill Tree / شجرة المهارات</h2>
+  <div class="card next-card">
+    <p class="subtitle">المهارات تفتح تدريجيًا حسب XP والتقدم، لتعرف ما الذي أصبح جاهزًا وما الذي ينتظرك.</p>
+    <button class="btn primary" id="refreshSkillTree"><i class="fa-solid fa-rotate"></i> Refresh Skills</button>
+    <div class="skill-tree-grid" id="skillTreeRoot"></div>
+  </div>
+</section>
+
+<section id="courtPro" class="pane next-level-pane">
+  <h2 class="section-title"><i class="fa-solid fa-gavel"></i> Court Room Simulator Pro / محاكاة المحكمة المتقدمة</h2>
+  <div class="dashboard-grid">
+    <div class="card next-card">
+      <h3>Session Controls</h3>
+      <select id="courtRole"><option>Defense Challenge</option><option>Judge Question</option><option>Expert Witness</option><option>Evidence Objection</option></select>
+      <button class="btn purple" id="generateCourtSession"><i class="fa-solid fa-scale-balanced"></i> Generate Court Challenge</button>
+      <button class="btn success" id="exportCourtSession"><i class="fa-solid fa-download"></i> Export Session</button>
+      <textarea id="courtProAnswer" placeholder="اكتب ردك الفني والقانوني هنا..."></textarea>
+    </div>
+    <div class="report-box next-output" id="courtProOutput">اضغط Generate Court Challenge لبدء جلسة محاكاة.</div>
+  </div>
+</section>
+
+<section id="evidenceVault" class="pane next-level-pane">
+  <h2 class="section-title"><i class="fa-solid fa-box-archive"></i> Evidence Vault / خزانة الأدلة</h2>
+  <div class="dashboard-grid">
+    <div class="card next-card">
+      <h3>Add Evidence Record</h3>
+      <input id="vaultCase" placeholder="Case name / اسم القضية">
+      <input id="vaultArtifact" placeholder="Artifact / الدليل">
+      <input id="vaultHash" placeholder="Hash / SHA-256">
+      <textarea id="vaultNote" placeholder="Notes / ملاحظات"></textarea>
+      <div class="actions"><button class="btn primary" id="addVaultEvidence">Add Evidence</button><button class="btn success" id="exportVault">Export Vault</button><button class="btn danger" id="clearVault">Clear Vault</button></div>
+    </div>
+    <div class="vault-list" id="vaultRoot"></div>
+  </div>
+</section>
+
+<section id="memoryTrainer" class="pane next-level-pane">
+  <h2 class="section-title"><i class="fa-solid fa-brain"></i> Memory Training Mode / تدريب الذاكرة المهنية</h2>
+  <div class="dashboard-grid">
+    <div class="card next-card">
+      <h3>Question</h3>
+      <div class="memory-question" id="memoryQuestion">اضغط Start لعرض سؤال.</div>
+      <input id="memoryAnswer" placeholder="Your answer / إجابتك">
+      <div class="actions"><button class="btn primary" id="startMemoryQuestion">Start</button><button class="btn success" id="checkMemoryAnswer">Check</button></div>
+    </div>
+    <div class="report-box next-output" id="memoryFeedback">التغذية الراجعة ستظهر هنا.</div>
+  </div>
+</section>
+
+<section id="learningOS" class="pane">
+  <div class="learning-os-hero">
+    <span class="eyebrow"><i class="fa-solid fa-layer-group"></i> DFIR Learning OS</span>
+    <h2>DFIR Learning OS / نظام تعلم وتحقيق احترافي</h2>
+    <p class="subtitle">All advanced product-level modules in one stable workspace: career mode, real cases, hands-on tasks, thinking engine, legal intelligence, profile, save state, portfolio, share link, mistake replay, time pressure, blind mode, evidence chain, and red-flag detection.</p>
+    <div class="learning-os-actions">
+      <button class="btn primary" id="generateRealCase"><i class="fa-solid fa-dice"></i> Generate Real Case</button>
+      <button class="btn success" id="saveOsState"><i class="fa-solid fa-bookmark"></i> Save State</button>
+      <button class="btn" id="restoreOsState"><i class="fa-solid fa-rotate-left"></i> Restore State</button>
+      <button class="btn purple" id="shareProgress"><i class="fa-solid fa-share-nodes"></i> Share Progress</button>
+    </div>
+  </div>
+
+  <div class="os-grid">
+    <div class="os-card">
+      <h3><i class="fa-solid fa-user-graduate"></i> DFIR Career Mode</h3>
+      <p class="os-muted">Career stage is estimated from your progress and unlocked skills.</p>
+      <div id="careerModeBox"></div>
+    </div>
+
+    <div class="os-card">
+      <h3><i class="fa-solid fa-user"></i> User Profile</h3>
+      <p class="os-muted">Local profile only. No backend or cloud storage.</p>
+      <div id="profileBox"></div>
+    </div>
+
+    <div class="os-card">
+      <h3><i class="fa-solid fa-scale-balanced"></i> Legal Intelligence Layer</h3>
+      <div id="legalIntelBox"></div>
+    </div>
+
+    <div class="os-card wide">
+      <h3><i class="fa-solid fa-folder-open"></i> Real Case Library + Generator</h3>
+      <div class="os-output" id="realCaseOutput">Generate a case to begin.</div>
+    </div>
+
+    <div class="os-card">
+      <h3><i class="fa-solid fa-brain"></i> Thinking Engine</h3>
+      <div class="os-output hint-content" id="thinkingEnginePrompt"></div>
+      <textarea id="thinkingEngineAnswer" placeholder="Write your reasoning..."></textarea>
+      <button class="btn primary" id="newThinkingPrompt">New Prompt</button>
+    </div>
+
+    <div class="os-card wide">
+      <h3><i class="fa-solid fa-terminal"></i> Hands-on Tasks</h3>
+      <div id="handsOnTask"></div>
+    </div>
+
+    <div class="os-card">
+      <h3><i class="fa-solid fa-file-export"></i> Portfolio Generator Pro</h3>
+      <div id="portfolioProBox"></div>
+    </div>
+
+    <div class="os-card">
+      <h3><i class="fa-solid fa-repeat"></i> Mistake Replay System</h3>
+      <div id="mistakeReplayBox"></div>
+    </div>
+
+    <div class="os-card">
+      <h3><i class="fa-solid fa-stopwatch"></i> Time Pressure Mode</h3>
+      <div class="os-timer" id="pressureTimer">10:00</div>
+      <button class="btn danger" id="startPressure">Start 10-Min Case</button>
+    </div>
+
+    <div class="os-card">
+      <h3><i class="fa-solid fa-eye-slash"></i> Blind Mode</h3>
+      <p class="os-muted">Hide hints and force yourself to investigate first.</p>
+      <button class="btn" id="toggleBlind">Toggle Blind Mode</button>
+    </div>
+
+    <div class="os-card wide">
+      <h3><i class="fa-solid fa-link"></i> Evidence Chain Builder</h3>
+      <div id="evidenceChainBox"></div>
+    </div>
+
+    <div class="os-card wide">
+      <h3><i class="fa-solid fa-triangle-exclamation"></i> Red Flag Detector</h3>
+      <textarea id="redFlagInput" placeholder="Paste a finding or report paragraph..."></textarea>
+      <button class="btn primary" id="checkRedFlag">Check Red Flags</button>
+      <div class="os-output os-warning" id="redFlagOutput"></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<script src="assets/js/offline-chart.js?v=8"></script>
+<script src="assets/js/security.js?v=8"></script>
+<script src="assets/js/app.js?v=8"></script>
+<script src="assets/js/software-engineering-track.js?v=9"></script>
+<script src="assets/js/resources-pro.js?v=11"></script>
+<script src="assets/js/pro-upgrades.js?v=8"></script>
+<script src="assets/js/full-upgrade.js?v=8"></script>
+<script src="assets/js/hostinger-polish.js?v=8"></script>
+<script src="assets/js/smart-usage.js?v=8"></script>
+<script src="assets/js/investigation-studio.js?v=8"></script>
+<script src="assets/js/i18n-enhancements.js?v=12"></script>
+<script src="assets/js/github-final-polish.js?v=1"></script>
+<script src="assets/js/final-growth.js?v=1"></script>
+<script src="assets/js/smart-engine.js?v=1"></script>
+<script src="assets/js/next-level-features.js?v=1"></script>
+<script src="assets/js/i18n-professional.js?v=2"></script>
+<script src="assets/js/roadmap-language-fix.js?v=1"></script>
+<script src="assets/js/i18n-clean-production.js?v=1"></script>
+<script src="assets/js/learning-os.js?v=1"></script>
+</body></html>

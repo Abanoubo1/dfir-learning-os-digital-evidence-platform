@@ -1,0 +1,86 @@
+[
+  [
+    "first-step",
+    "fa-shoe-prints",
+    "First Step",
+    "Complete your first task / أكمل أول مهمة",
+    10
+  ],
+  [
+    "week-warrior",
+    "fa-calendar-check",
+    "Week Warrior",
+    "Complete 7 tasks / أكمل 7 مهام",
+    70
+  ],
+  [
+    "month-master",
+    "fa-calendar-days",
+    "Month Master",
+    "Complete 28 tasks / أكمل شهرًا",
+    280
+  ],
+  [
+    "core-dfir",
+    "fa-shield-halved",
+    "Core DFIR Badge",
+    "Progress in Core DFIR",
+    500
+  ],
+  [
+    "mobile",
+    "fa-mobile-screen",
+    "Mobile Badge",
+    "Progress in Mobile Forensics",
+    700
+  ],
+  [
+    "network",
+    "fa-network-wired",
+    "Network Badge",
+    "Progress in Network Forensics",
+    900
+  ],
+  [
+    "malware",
+    "fa-bug",
+    "Malware Badge",
+    "Progress in Malware Analysis",
+    1100
+  ],
+  [
+    "law-tech",
+    "fa-scale-balanced",
+    "Legal-Tech Mind",
+    "Law + technology integration",
+    1400
+  ],
+  [
+    "report-writer",
+    "fa-file-signature",
+    "Report Writer",
+    "Produce reports",
+    1800
+  ],
+  [
+    "academic",
+    "fa-graduation-cap",
+    "Academic Investigator",
+    "Structured study progress",
+    2400
+  ],
+  [
+    "court-ready",
+    "fa-gavel",
+    "Court Ready",
+    "Expert witness simulation",
+    3200
+  ],
+  [
+    "legend",
+    "fa-crown",
+    "Professional Legend",
+    "Near full completion",
+    4500
+  ]
+]

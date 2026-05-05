@@ -1,0 +1,298 @@
+[
+  {
+    "id": "case-whatsapp",
+    "title": "WhatsApp Deleted Messages / قضية واتساب محذوف",
+    "track": "Mobile Forensics",
+    "difficulty": "Beginner",
+    "scenario": "Analyze a training WhatsApp export/SQLite-like dataset and build a legally neutral timeline.",
+    "evidence": [
+      "messages.csv",
+      "attachments/",
+      "device-notes.txt"
+    ],
+    "tasks": [
+      "Define scope",
+      "Index messages",
+      "Extract timestamps",
+      "Correlate attachments",
+      "Write findings",
+      "Legal conclusion"
+    ],
+    "resources": [
+      "sqlite",
+      "mobsf",
+      "nist86",
+      "ntra175"
+    ]
+  },
+  {
+    "id": "case-usb",
+    "title": "USB Artifact Case / قضية USB",
+    "track": "Core DFIR",
+    "difficulty": "Intermediate",
+    "scenario": "Determine whether a USB device was connected and produce a timeline.",
+    "evidence": [
+      "SYSTEM hive",
+      "SOFTWARE hive",
+      "Event Logs"
+    ],
+    "tasks": [
+      "Identify USBSTOR",
+      "Review MountedDevices",
+      "Check Event Logs",
+      "Build timeline",
+      "Report"
+    ],
+    "resources": [
+      "13cubed",
+      "zimmerman",
+      "nist86"
+    ]
+  },
+  {
+    "id": "case-pcap",
+    "title": "Suspicious PCAP / اتصال شبكة مشبوه",
+    "track": "Network Forensics",
+    "difficulty": "Intermediate",
+    "scenario": "Analyze a PCAP and extract IPs, domains, protocols and indicators.",
+    "evidence": [
+      "capture.pcap",
+      "dns-notes.txt"
+    ],
+    "tasks": [
+      "Open PCAP",
+      "Filter DNS",
+      "Filter HTTP",
+      "Extract indicators",
+      "Write incident summary"
+    ],
+    "resources": [
+      "wireshark",
+      "zeek",
+      "cyberchef"
+    ]
+  },
+  {
+    "id": "case-memory",
+    "title": "Memory Dump Triage / تحليل ذاكرة",
+    "track": "Malware Analysis",
+    "difficulty": "Advanced",
+    "scenario": "Analyze a memory image for suspicious processes and network connections.",
+    "evidence": [
+      "memory.raw",
+      "hashes.txt"
+    ],
+    "tasks": [
+      "List processes",
+      "Find network connections",
+      "Review command lines",
+      "Extract suspicious indicators",
+      "Triage report"
+    ],
+    "resources": [
+      "volatility",
+      "remnux",
+      "virustotal"
+    ]
+  },
+  {
+    "id": "case-browser",
+    "title": "Browser History Timeline / خط زمني للمتصفح",
+    "track": "Core DFIR",
+    "difficulty": "Beginner",
+    "scenario": "Analyze browser history, downloads, and cache artifacts to reconstruct user activity within an authorized scope.",
+    "evidence": [
+      "History.sqlite",
+      "Downloads metadata",
+      "Screenshots"
+    ],
+    "tasks": [
+      "Define scope",
+      "Parse history",
+      "Extract downloads",
+      "Normalize timestamps",
+      "Correlate screenshots",
+      "Write neutral findings"
+    ],
+    "resources": [
+      "sqlite",
+      "cyberchef",
+      "nist86"
+    ]
+  },
+  {
+    "id": "case-email-phishing",
+    "title": "Phishing Email Triage / تحليل بريد تصيّد",
+    "track": "Network Forensics",
+    "difficulty": "Beginner-Intermediate",
+    "scenario": "Inspect a suspicious email package and identify sender infrastructure, URLs, attachments, and user impact.",
+    "evidence": [
+      "email.eml",
+      "headers.txt",
+      "attachment-hash.txt"
+    ],
+    "tasks": [
+      "Review headers",
+      "Extract URLs",
+      "Check domains",
+      "Hash attachment",
+      "Build IOC table",
+      "Recommend containment"
+    ],
+    "resources": [
+      "cyberchef",
+      "virustotal",
+      "nist61"
+    ]
+  },
+  {
+    "id": "case-android-sms",
+    "title": "Android SMS & Calls / رسائل ومكالمات أندرويد",
+    "track": "Mobile Forensics",
+    "difficulty": "Intermediate",
+    "scenario": "Review exported Android SMS/call artifacts and produce a timeline for a mock legal inquiry.",
+    "evidence": [
+      "mmssms.db",
+      "contacts.db",
+      "calllog.db"
+    ],
+    "tasks": [
+      "Open SQLite",
+      "Identify tables",
+      "Export messages",
+      "Correlate contacts",
+      "Build timeline",
+      "Write legal caveats"
+    ],
+    "resources": [
+      "sqlite",
+      "mobsf",
+      "nist86",
+      "ntra175"
+    ]
+  },
+  {
+    "id": "case-windows-rdp",
+    "title": "Windows RDP Logon Case / دخول RDP",
+    "track": "Core DFIR",
+    "difficulty": "Intermediate",
+    "scenario": "Determine whether remote logon occurred and document source IPs, accounts, and timestamps.",
+    "evidence": [
+      "Security.evtx",
+      "TerminalServices logs",
+      "SRUM sample"
+    ],
+    "tasks": [
+      "Review Event IDs",
+      "Identify source IP",
+      "Correlate account",
+      "Check persistence clues",
+      "Timeline",
+      "Report"
+    ],
+    "resources": [
+      "13cubed",
+      "zimmerman",
+      "sysmon"
+    ]
+  },
+  {
+    "id": "case-dns-tunnel",
+    "title": "DNS Tunneling Suspicion / اشتباه DNS Tunneling",
+    "track": "Network Forensics",
+    "difficulty": "Advanced",
+    "scenario": "Analyze DNS-heavy traffic and identify abnormal domains, query patterns, and possible exfiltration indicators.",
+    "evidence": [
+      "dns.pcap",
+      "zeek-dns.log"
+    ],
+    "tasks": [
+      "Filter DNS",
+      "Measure query length",
+      "Group by domain",
+      "Find entropy clues",
+      "Extract IOCs",
+      "Write incident summary"
+    ],
+    "resources": [
+      "wireshark",
+      "zeek",
+      "cyberchef"
+    ]
+  },
+  {
+    "id": "case-ransomware-triage",
+    "title": "Ransomware First Response / استجابة أولية لفدية",
+    "track": "Malware Analysis",
+    "difficulty": "Advanced",
+    "scenario": "Triage a simulated ransomware incident using logs, hashes, ransom note, and process clues.",
+    "evidence": [
+      "ransom-note.txt",
+      "process-list.csv",
+      "hashes.txt",
+      "eventlogs/"
+    ],
+    "tasks": [
+      "Preserve evidence",
+      "Identify first seen time",
+      "Review processes",
+      "Check hashes",
+      "List affected folders",
+      "Write containment plan"
+    ],
+    "resources": [
+      "remnux",
+      "virustotal",
+      "sysmon",
+      "nist61"
+    ]
+  },
+  {
+    "id": "case-image-metadata",
+    "title": "Image Metadata Authenticity / فحص بيانات صورة",
+    "track": "Core DFIR",
+    "difficulty": "Beginner",
+    "scenario": "Inspect images for metadata, modification clues, timestamps, and reporting limits.",
+    "evidence": [
+      "photo.jpg",
+      "social-post.png",
+      "case-notes.txt"
+    ],
+    "tasks": [
+      "Extract EXIF",
+      "Compare timestamps",
+      "Document limitations",
+      "Preserve originals",
+      "Write conclusion"
+    ],
+    "resources": [
+      "exiftool",
+      "nist86",
+      "cyberchef"
+    ]
+  },
+  {
+    "id": "case-mobile-app",
+    "title": "Suspicious APK Static Review / مراجعة APK",
+    "track": "Mobile Forensics",
+    "difficulty": "Advanced",
+    "scenario": "Perform safe static review of an APK and identify permissions, endpoints, and risky behaviors.",
+    "evidence": [
+      "sample.apk",
+      "hashes.txt"
+    ],
+    "tasks": [
+      "Hash file",
+      "Run static analysis",
+      "Review permissions",
+      "Extract URLs",
+      "Map risk",
+      "Write safe handling notes"
+    ],
+    "resources": [
+      "mobsf",
+      "virustotal",
+      "remnux"
+    ]
+  }
+]

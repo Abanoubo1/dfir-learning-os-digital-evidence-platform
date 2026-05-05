@@ -1,0 +1,5 @@
+{
+  "chainOfCustody":"CHAIN OF CUSTODY / سلسلة حيازة الدليل\n\nCase ID: __________\nEvidence ID: __________\nDescription: __________\nCollected by: __________\nDate/Time: __________\nLocation: __________\nHash Before: __________\nHash After: __________\nStorage Location: __________\n\nTransfers:\n1) From: ____ To: ____ Date/Time: ____ Purpose: ____ Signature: ____\n2) From: ____ To: ____ Date/Time: ____ Purpose: ____ Signature: ____\n\nNotes:\n__________________________________________________",
+  "expertReport":"DIGITAL FORENSIC EXPERT REPORT TEMPLATE\n\n1. Executive Summary\n2. Authority and Scope\n3. Evidence Received\n4. Tools and Environment\n5. Methodology\n6. Findings\n7. Limitations\n8. Legal-Technical Analysis\n9. Conclusion\n10. Appendices: hashes, screenshots, timelines, logs",
+  "evidenceMatrix":"EVIDENCE MATRIX\n\nFinding | Source | Timestamp | Tool | Hash/Reference | Confidence | Legal relevance\n--------|--------|-----------|------|----------------|------------|----------------\n"
+}
